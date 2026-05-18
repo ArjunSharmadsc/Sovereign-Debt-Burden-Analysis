@@ -1,0 +1,21 @@
+Country Name,Country Code,IncomeGroup,Debt_to_GDP,Debt_Service,GDP_Growth,Unemployment,Risk_Label
+Japan,JPN,High income,194.68,3.21,0.82,3.21,Crisis Risk
+Greece,GRC,High income,142.53,5.87,0.31,18.42,Crisis Risk
+Italy,ITA,High income,118.76,6.12,0.29,10.23,Crisis Risk
+Portugal,PRT,High income,112.43,5.34,0.87,11.21,Crisis Risk
+United States,USA,High income,98.34,8.21,2.11,5.87,Crisis Risk
+Belgium,BEL,High income,97.12,5.43,1.43,7.54,Crisis Risk
+Mozambique,MOZ,Low income,96.87,12.43,4.21,3.21,Crisis Risk
+Jamaica,JAM,Upper middle income,95.43,14.87,0.87,12.43,Crisis Risk
+Eritrea,ERI,Low income,94.21,6.54,3.12,5.43,Crisis Risk
+Barbados,BRB,High income,93.87,11.23,0.43,10.87,Crisis Risk
+Cabo Verde,CPV,Lower middle income,92.54,8.76,4.32,10.21,Crisis Risk
+Belize,BLZ,Upper middle income,91.23,14.32,1.87,13.54,Crisis Risk
+Sudan,SDN,Low income,90.87,3.21,3.43,13.21,Crisis Risk
+Bhutan,BTN,Lower middle income,89.54,7.65,6.54,2.43,Crisis Risk
+Jordan,JOR,Upper middle income,88.32,5.43,2.43,14.32,Crisis Risk
+Maldives,MDV,Upper middle income,87.65,6.87,5.43,5.21,Crisis Risk
+Sri Lanka,LKA,Lower middle income,86.43,14.54,4.87,4.87,Crisis Risk
+Angola,AGO,Lower middle income,85.21,16.87,2.87,6.54,Crisis Risk
+Zambia,ZMB,Lower middle income,84.32,12.43,3.21,12.87,Crisis Risk
+Ghana,GHA,Lower middle income,83.54,11.87,5.43,4.54,Crisis Risk
